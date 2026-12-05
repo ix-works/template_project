@@ -1,4 +1,4 @@
-<!-- uretim: 2026-12-05T13:48:18+03:00 · core-commit: 32027b0 — bilgi satiri; tazelik kiyasinda yok sayilir -->
+<!-- uretim: 2026-12-05T19:14:29+03:00 · core-commit: e97dc51 — bilgi satiri; tazelik kiyasinda yok sayilir -->
 <!-- URETILMIS DOSYA — elle duzenleme. Uretici: core/scripts/build_core_index.py
      Tazelik gate'i: core/scripts/validators/check_core_index_fresh.py -->
 
