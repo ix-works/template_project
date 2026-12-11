@@ -1,4 +1,4 @@
-<!-- uretim: 2026-12-05T19:14:29+03:00 · core-commit: e97dc51 — bilgi satiri; tazelik kiyasinda yok sayilir -->
+<!-- uretim: 2026-12-11T11:00:39+03:00 · core-commit: fe26124 — bilgi satiri; tazelik kiyasinda yok sayilir -->
 <!-- URETILMIS DOSYA — elle duzenleme. Uretici: core/scripts/build_core_index.py
      Tazelik gate'i: core/scripts/validators/check_core_index_fresh.py -->
 
@@ -68,7 +68,7 @@
 - [`core/playbook/howto-sistem-denetimi.md`](../core/playbook/howto-sistem-denetimi.md) — HOWTO — Sistem Denetimi Runbook'u (envanter + hata-tekrarı + verimlilik + sadeleştirme)
 - [`core/playbook/howto-talimat-dosyasi-bakimi.md`](../core/playbook/howto-talimat-dosyasi-bakimi.md) — HOWTO — Talimat-Dosyası Bakımı (CLAUDE.md · rules · auto-memory)
 - [`core/playbook/howto-ui-kaynagi-geri-kurma.md`](../core/playbook/howto-ui-kaynagi-geri-kurma.md) — How-To: UI kaynağı yok ya da başka makinede revize edildi — BSP'den geri kur, eşle, güvenli deploy et
-- [`core/playbook/howto-ui5-ortak-kutuphane.md`](../core/playbook/howto-ui5-ortak-kutuphane.md) — How-To: Rapor ekranını projenin ORTAK EKRAN KÜTÜPHANESİNE bağla (varyant + kolon filtresi + toplam / ara toplam)
+- [`core/playbook/howto-ui5-ortak-kutuphane.md`](../core/playbook/howto-ui5-ortak-kutuphane.md) — How-To: Rapor ekranını projenin ORTAK EKRAN KÜTÜPHANESİNE bağla (varyant + seçim varyantı + kolon filtresi + toplam / ara toplam)
 - [`core/playbook/intake-triage.md`](../core/playbook/intake-triage.md) — Geliştirme talebi alım protokolü — kapsam-sınıflama + 3-eksen araştırma + kanıtlı değerlendirme
 - [`core/playbook/known-errors.md`](../core/playbook/known-errors.md) — Bilinen Hatalar ve Çözümlü Durumlar
 - [`core/playbook/lessons-learned.md`](../core/playbook/lessons-learned.md) — Tekrarlayan hata pattern'leri ve trigger phrases
