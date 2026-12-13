@@ -1,4 +1,4 @@
-<!-- uretim: 2026-12-11T11:00:39+03:00 · core-commit: fe26124 — bilgi satiri; tazelik kiyasinda yok sayilir -->
+<!-- uretim: 2026-12-13T19:55:43+03:00 · core-commit: 5a09386 — bilgi satiri; tazelik kiyasinda yok sayilir -->
 <!-- URETILMIS DOSYA — elle duzenleme. Uretici: core/scripts/build_core_index.py
      Tazelik gate'i: core/scripts/validators/check_core_index_fresh.py -->
 
@@ -13,7 +13,7 @@
 > · `rg -L --no-ignore <p>` · `find -L core`. Kokten path'siz arama = sessiz sifir.
 
 
-## `core/playbook/` (72 dosya)
+## `core/playbook/` (75 dosya)
 
 - [`core/playbook/00-discipline-and-principles.md`](../core/playbook/00-discipline-and-principles.md) — ADT Disiplini, Hızlı Erişim ve Genel Prensipler
 - [`core/playbook/README.md`](../core/playbook/README.md) — Playbook — SAP ADT Operasyonel Pattern Bankası
@@ -57,10 +57,13 @@
 - [`core/playbook/howto-document-lock.md`](../core/playbook/howto-document-lock.md) — How-To: VA02-Tarzı Belge Kilidi (App-Level, ortak ZSD000)
 - [`core/playbook/howto-dynpro-gui-status-generation.md`](../core/playbook/howto-dynpro-gui-status-generation.md) — Klasik Dynpro ekranı + GUI status'un ortak üreteç FM ile (SOAP-RFC, dialog context) üretilmesi — 16-parametrelik imza, donör seçimi, ekran alanı/buton üretimi, CUA merge, doğrulama protokolü
 - [`core/playbook/howto-ecc-s4-yeniden-yazim.md`](../core/playbook/howto-ecc-s4-yeniden-yazim.md) — HOWTO — ECC (legacy) geliştirmesini S/4'te YENİDEN YAZMAK
+- [`core/playbook/howto-gun-sonu.md`](../core/playbook/howto-gun-sonu.md) — HOWTO — Gün sonu (`/gunsonu`)
 - [`core/playbook/howto-infra-fix-proseduru.md`](../core/playbook/howto-infra-fix-proseduru.md) — HOWTO — İnfra-Fix Prosedürü: DONDUR → SINIFLA → (EXPRESS | KUYRUK) → İNFRA-EXPERT
 - [`core/playbook/howto-kullanici-dokumani-pdf-ekran-goruntulu.md`](../core/playbook/howto-kullanici-dokumani-pdf-ekran-goruntulu.md) — How-To: Markdown Dökümanı → Ekran Görüntülü Şık PDF (KD/FS/TS)
 - [`core/playbook/howto-kuyruk-dikis-sozlesmesi.md`](../core/playbook/howto-kuyruk-dikis-sozlesmesi.md) — HOWTO — "Kuyruk-dikiş" sözleşmesi: toplu yapay zekâ yargısını kodla dikmek
 - [`core/playbook/howto-lovc-belge-konfigurasyonu-okuma-yazma.md`](../core/playbook/howto-lovc-belge-konfigurasyonu-okuma-yazma.md) — HOWTO — Klasik varyant konfigürasyonu (LO-VC): satış belgesi konfigürasyonunu okuma ve değiştirme
+- [`core/playbook/howto-otonom-mod.md`](../core/playbook/howto-otonom-mod.md) — HOWTO — Otonom mod: kullanıcı ekranda değilken çalışma (`/otonom`)
+- [`core/playbook/howto-oturum-baslangici.md`](../core/playbook/howto-oturum-baslangici.md) — HOWTO — Oturum başlangıcı: "nerede kaldık" (`/basla`)
 - [`core/playbook/howto-packing-instruction-consumption.md`](../core/playbook/howto-packing-instruction-consumption.md) — How-To — Ambalajlama Talimatı Tüketimi (POP/POF → kasa + kasa-içi adet)
 - [`core/playbook/howto-pdf-ads-xdp.md`](../core/playbook/howto-pdf-ads-xdp.md) — How-To: SFP form objesi OLMADAN PDF üretmek — AI'ın yazdığı XDP + `CL_FP_ADS_UTIL=>RENDER_PDF` (+ mail eki)
 - [`core/playbook/howto-rap-eml-sales-order-create-update.md`](../core/playbook/howto-rap-eml-sales-order-create-update.md) — How-to: Released Sales Order BO (I_SalesOrderTP) EML ile create / update
@@ -164,4 +167,4 @@
 
 ---
 
-**Toplam 118 dokuman · 3 kod isaretcisi.** Bu dosya uretilmistir; icerik degistiginde `build_core_index.py` yeniden kosulur.
+**Toplam 121 dokuman · 3 kod isaretcisi.** Bu dosya uretilmistir; icerik degistiginde `build_core_index.py` yeniden kosulur.
